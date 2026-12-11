@@ -1,5 +1,5 @@
 # Stage 1: Build the Go binary
-FROM registry.access.redhat.com/ubi9/go-toolset:9.9-1796287627 AS builder
+FROM registry.access.redhat.com/ubi9/go-toolset:9.9-1796920965 AS builder
 ARG TARGETOS
 ARG TARGETARCH
 
